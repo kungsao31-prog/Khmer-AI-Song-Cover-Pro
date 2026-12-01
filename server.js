@@ -1,4 +1,4 @@
-"use strict";
+ "use strict";
 
 require("dotenv").config();
 
@@ -99,7 +99,8 @@ async function writeKhmerSong({ title, topic, style, voice, details }) {
   }
 
   const modelsToTry = [
-    process.env.GEMINI_MODEL || "gemini-2.5-flash",
+    const model = genAI.getGenerativeModel({ model: "gemini-3.5-flash-lite" });
+  
     "gemini-2.5-flash-lite"
   ];
 
